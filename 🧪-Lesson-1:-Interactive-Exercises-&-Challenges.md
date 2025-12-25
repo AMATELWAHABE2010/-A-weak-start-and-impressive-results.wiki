@@ -39,3 +39,42 @@ Description: A script that captures the user's name and age, then calculates the
     Documentation: "The int() function strictly expects numeric characters; any other input will terminate the script execution."
 
      <img width="708" height="406" alt="Capture d’écran 2025-12-25 122812" src="https://github.com/user-attachments/assets/58986051-bbe2-42b1-8409-4ef65fe3d9bd" />
+
+Exercise 2: Rectangle Area Calculator 📐
+
+Description: Calculates the area of a rectangle. This exercise focuses on using float() to handle decimal dimensions.
+
+
+<img width="702" height="401" alt="Capture d’écran 2025-12-25 123043" src="https://github.com/user-attachments/assets/45a80481-5695-4628-aa56-b5d0265d5fec" />
+
+📝 Notes on Exercise 2: Rectangle Area Calculator
+1. Precision with Floats 📏
+
+    Observation: Dimensions like length and width are rarely whole numbers in physics and engineering.
+
+    Technical Choice: We use float() instead of int() to allow decimal inputs (e.g., 5.5m).
+
+    Lesson: Using float makes the application more versatile and accurate for real-world measurements.
+
+2. The Logic of Data Flow 🔄
+
+    Observation: The calculation area = length * width must happen after both variables are defined and converted.
+
+    Common Mistake: Trying to calculate the area before getting the inputs or before casting them to numeric types.
+
+    Best Practice: Follow the Input → Process → Output sequence strictly to avoid NameError.
+
+3. Mathematical Consistency ⚖️
+
+    Observation: Python handles the multiplication of two floats perfectly, but the output can sometimes have many decimal places (e.g., 15.000000000000002).
+
+
+4. Critical Bug: Non-Numeric Input 🛑
+
+    The Error: ValueError: could not convert string to float.
+
+    Scenario: This happens if the user enters a symbol (like "5m") or a comma instead of a dot (like "5,5").
+
+    Documentation: "In Python, the decimal separator must always be a dot (.), not a comma (,). Users must be instructed to enter pure numbers."
+
+<img width="697" height="433" alt="Capture d’écran 2025-12-25 123354" src="https://github.com/user-attachments/assets/d9b0b00b-b988-4bf7-9fd9-39dbda715bda" />
