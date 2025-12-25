@@ -1,7 +1,8 @@
 Exercise 1: Personal Greeting 👤
 
 Description: A script that captures the user's name and age, then calculates their age for the following year. It demonstrates string input and basic integer casting.
-<img width="667" height="151" alt="Capture d’écran 2025-12-25 122108" src="https://github.com/user-attachments/assets/ca22ad83-8075-49c8-99da-8db9ac425423" />
+    <img width="667" height="151" alt="Capture d’écran 2025-12-25 122108" src="https://github.com/user-attachments/assets/ca22ad83-8075-49c8-99da-8db9ac425423" />
+
 📝 Notes on Exercise 1: Personal Greeting
 1. The Default Data Type (Input behavior) ⚠️
 
@@ -37,4 +38,4 @@ Description: A script that captures the user's name and age, then calculates the
 
     Documentation: "The int() function strictly expects numeric characters; any other input will terminate the script execution."
 
-<img width="708" height="406" alt="Capture d’écran 2025-12-25 122812" src="https://github.com/user-attachments/assets/58986051-bbe2-42b1-8409-4ef65fe3d9bd" />
+     <img width="708" height="406" alt="Capture d’écran 2025-12-25 122812" src="https://github.com/user-attachments/assets/58986051-bbe2-42b1-8409-4ef65fe3d9bd" />
