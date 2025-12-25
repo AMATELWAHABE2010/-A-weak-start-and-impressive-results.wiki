@@ -83,9 +83,11 @@ Exercise 7: Average Score Calculator 📊
 
 Description: Takes three different scores and calculates their average. It emphasizes the importance of using parentheses to ensure correct mathematical order.
 
-<img width="706" height="388" alt="Capture d’écran 2025-12-25 123733" src="https://github.com/user-attachments/assets/aa526460-f819-4241-b7ff-0d
+<img width="399" height="87" alt="Capture d’écran 2025-12-25 124741" src="https://github.com/user-attachments/assets/ce02b9f0-4fdd-46da-b7cf-471fe78c7470" />
+
 
 🚀 Challenge
+
 🎯 Overview
 
 This challenge integrates Newton’s First Law, Motion Kinematics, and Mass Systems (Barycenter) into a single interactive Python program.
