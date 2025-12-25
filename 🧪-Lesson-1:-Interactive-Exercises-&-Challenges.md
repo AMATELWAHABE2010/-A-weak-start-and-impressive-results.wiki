@@ -1,7 +1,7 @@
 Exercise 1: Personal Greeting 👤
 
 Description: A script that captures the user's name and age, then calculates their age for the following year. It demonstrates string input and basic integer casting.
-    <img width="667" height="151" alt="Capture d’écran 2025-12-25 122108" src="https://github.com/user-attachments/assets/ca22ad83-8075-49c8-99da-8db9ac425423" />
+                         <img width="667" height="151" alt="Capture d’écran 2025-12-25 122108" src="https://github.com/user-attachments/assets/ca22ad83-8075-49c8-99da-8db9ac425423" />
 
 📝 Notes on Exercise 1: Personal Greeting
 1. The Default Data Type (Input behavior) ⚠️
@@ -45,7 +45,7 @@ Exercise 2: Rectangle Area Calculator 📐
 Description: Calculates the area of a rectangle. This exercise focuses on using float() to handle decimal dimensions.
 
 
-<img width="702" height="401" alt="Capture d’écran 2025-12-25 123043" src="https://github.com/user-attachments/assets/45a80481-5695-4628-aa56-b5d0265d5fec" />
+                  <img width="702" height="401" alt="Capture d’écran 2025-12-25 123043" src="https://github.com/user-attachments/assets/45a80481-5695-4628-aa56-b5d0265d5fec" />
 
 📝 Notes on Exercise 2: Rectangle Area Calculator
 1. Precision with Floats 📏
@@ -77,4 +77,4 @@ Description: Calculates the area of a rectangle. This exercise focuses on using 
 
     Documentation: "In Python, the decimal separator must always be a dot (.), not a comma (,). Users must be instructed to enter pure numbers."
 
-<img width="697" height="433" alt="Capture d’écran 2025-12-25 123354" src="https://github.com/user-attachments/assets/d9b0b00b-b988-4bf7-9fd9-39dbda715bda" />
+             <img width="697" height="433" alt="Capture d’écran 2025-12-25 123354" src="https://github.com/user-attachments/assets/d9b0b00b-b988-4bf7-9fd9-39dbda715bda" />
