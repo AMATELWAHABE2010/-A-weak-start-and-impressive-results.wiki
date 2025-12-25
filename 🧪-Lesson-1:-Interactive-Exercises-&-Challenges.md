@@ -45,7 +45,7 @@ Exercise 2: Rectangle Area Calculator 📐
 Description: Calculates the area of a rectangle. This exercise focuses on using float() to handle decimal dimensions.
 
 
-                  <img width="702" height="401" alt="Capture d’écran 2025-12-25 123043" src="https://github.com/user-attachments/assets/45a80481-5695-4628-aa56-b5d0265d5fec" />
+<img width="702" height="401" alt="Capture d’écran 2025-12-25 123043" src="https://github.com/user-attachments/assets/45a80481-5695-4628-aa56-b5d0265d5fec" />
 
 📝 Notes on Exercise 2: Rectangle Area Calculator
 1. Precision with Floats 📏
@@ -77,7 +77,7 @@ Description: Calculates the area of a rectangle. This exercise focuses on using 
 
     Documentation: "In Python, the decimal separator must always be a dot (.), not a comma (,). Users must be instructed to enter pure numbers."
 
-             <img width="697" height="433" alt="Capture d’écran 2025-12-25 123354" src="https://github.com/user-attachments/assets/d9b0b00b-b988-4bf7-9fd9-39dbda715bda" />
+  <img width="697" height="433" alt="Capture d’écran 2025-12-25 123354" src="https://github.com/user-attachments/assets/d9b0b00b-b988-4bf7-9fd9-39dbda715bda" />
 
 Exercise 7: Average Score Calculator 📊
 
@@ -85,7 +85,44 @@ Description: Takes three different scores and calculates their average. It empha
 
 <img width="706" height="388" alt="Capture d’écran 2025-12-25 123733" src="https://github.com/user-attachments/assets/aa526460-f819-4241-b7ff-0d
 
+🚀 Challenge
+🎯 Overview
+
+This challenge integrates Newton’s First Law, Motion Kinematics, and Mass Systems (Barycenter) into a single interactive Python program.
+📝 Technical Notes & Errors (Debugging Log)
+1. Logical Error: The Equilibrium Paradox ⚖️
+
+    The Mistake: In the initial draft, sum_f == 0 and speed == 0 was labeled as "Motion".
+
+    The Correction: According to the Inertia Principle, if the sum of forces is zero and the object is not moving, it is at Rest. If it is already moving, it continues in Uniform Rectilinear Motion.
+
+    Refined Logic:
+
+        sum_f == 0 and speed == 0 → Rest.
+
+        sum_f == 0 and speed > 0 → Uniform Motion.
+
+2. The "Hidden Space" Bug (String Input) ⌨️
+
+    The Mistake: Using if Mouvement == "parallel":. If the user typed " parallel" (with a space) or "Parallel" (capitalized), the code would fail.
+
+    The Correction: Applied .strip().lower() to the input.
+
+    Lesson: Always "sanitize" user strings to prevent unnecessary crashes or ignored conditions.
+
+3. Precision in Physics Formulas 📏
+
+    The Mistake: Using m1*x1 + m2*x2 / m1 + m2 without parentheses.
+
+    The Error: Python follows PEMDAS, so it would only divide m2*x2 by m1, leading to a mathematically incorrect Barycenter.
+
+    The Correction: Used nested parentheses: (m1 * x1 + m2 * x2) / (m1 + m2).
+🖼️ Image Documentation (Visual Comparison)
+📸 Image 1: Before Refinement (The Logic Bug)
+
 <img width="978" height="983" alt="Capture d’écran 2025-12-25 124133" src="https://github.com/user-attachments/assets/0ff75055-9c94-4613-afdc-19015f89a057" />
 910d0ee101" />
+
+📸 Image 2: After Refinement (The Final Engine)
 
 <img width="1131" height="945" alt="Capture d’écran 2025-12-25 124032" src="https://github.com/user-attachments/assets/0576ffb2-83c2-4676-a54b-9717ee9dec8b" />
