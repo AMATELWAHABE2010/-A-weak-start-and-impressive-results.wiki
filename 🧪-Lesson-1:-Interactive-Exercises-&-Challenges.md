@@ -82,6 +82,7 @@ Description: Calculates the area of a rectangle. This exercise focuses on using 
 Exercise 7: Average Score Calculator 📊
 
 Description: Takes three different scores and calculates their average. It emphasizes the importance of using parentheses to ensure correct mathematical order.
+
 <img width="706" height="388" alt="Capture d’écran 2025-12-25 123733" src="https://github.com/user-attachments/assets/aa526460-f819-4241-b7ff-0d
 
 <img width="978" height="983" alt="Capture d’écran 2025-12-25 124133" src="https://github.com/user-attachments/assets/0ff75055-9c94-4613-afdc-19015f89a057" />
